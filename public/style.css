@@ -1,6 +1,6 @@
 :root {
     --f1-red: #e10600;
-    --glass: rgba(0, 0, 0, 0.7);
+    --glass: rgba(100, 0, 0, 0.7);
 }
 
 body {
@@ -13,7 +13,7 @@ body {
 }
 
 .grid-container {
-    max-width: 1400px;
+    max-width: 1620px;
     margin: 0 auto;
 }
 
@@ -23,7 +23,8 @@ body {
     align-items: center;
     background: var(--glass);
     backdrop-filter: blur(10px); /* Frosted glass effect */
-    border-left: 6px solid var(--f1-red);
+    border-left: 6px solid;
+    border-bottom: 2px solid;
     margin-bottom: 12px;
     height: 70px;
     opacity: 0; /* Start hidden for GSAP */
@@ -47,6 +48,12 @@ body {
 
 .first-name { font-size: 0.9rem; display: block; line-height: 1; opacity: 0.8; }
 .last-name { font-size: 1.6rem; font-weight: 700; line-height: 1; }
+
+.team-text {
+    padding-right: 2.5%;
+    font-size: 1.3rem;
+    opacity: 0.7;
+}
 
 .team-logo {
     width: 50px;
