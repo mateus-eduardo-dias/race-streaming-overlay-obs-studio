@@ -1,0 +1,16 @@
+{
+  "name": "overlay_obs",
+  "version": "1.0.0",
+  "description": "A test",
+  "license": "ISC",
+  "author": "mateus-eduardo-dias",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start:dev": "node server"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.2.1"
+  }
+}

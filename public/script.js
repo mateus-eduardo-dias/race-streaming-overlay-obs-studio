@@ -1,0 +1,1 @@
+gsap.to('#box', {x: 400, duration: 1})
