@@ -1,10 +1,55 @@
-#box-wrap {
-    width: 100%;
-    height: 300px;
+:root {
+    --f1-red: #e10600;
+    --glass: rgba(0, 0, 0, 0.7);
 }
 
-#box {
-    background-color: red;
-    width: 50%;
-    height: 100%;
+body {
+    background-color: black;
+    font-family: 'Titillium Web', sans-serif;
+    height: 1080px;
+    width: 1920px;
+    overflow: hidden;
+    color: white;
+}
+
+.grid-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* The Driver Card */
+.driver-card {
+    display: flex;
+    align-items: center;
+    background: var(--glass);
+    backdrop-filter: blur(10px); /* Frosted glass effect */
+    border-left: 6px solid var(--f1-red);
+    margin-bottom: 12px;
+    height: 70px;
+    opacity: 0; /* Start hidden for GSAP */
+    transform: translateX(-50px);
+    clip-path: polygon(0 0, 95% 0, 100% 100%, 0% 100%); /* Slight F1 slant */
+}
+
+.pos {
+    font-weight: 900;
+    font-size: 1.8rem;
+    width: 60px;
+    text-align: center;
+    border-right: 1px solid rgba(255,255,255,0.2);
+    margin-right: 15px;
+}
+
+.name-container {
+    flex-grow: 1;
+    text-transform: uppercase;
+}
+
+.first-name { font-size: 0.9rem; display: block; line-height: 1; opacity: 0.8; }
+.last-name { font-size: 1.6rem; font-weight: 700; line-height: 1; }
+
+.team-logo {
+    width: 50px;
+    margin-right: 20px;
+    filter: brightness(0) invert(1); /* Makes logos white */
 }
