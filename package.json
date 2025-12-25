@@ -1,8 +1,8 @@
 {
-  "name": "overlay_obs",
+  "name": "race-overlay-obs",
   "version": "1.0.0",
-  "description": "A test",
-  "license": "ISC",
+  "description": "A race overlay for OBS Studio",
+  "license": "Apache-2.0",
   "author": "mateus-eduardo-dias",
   "type": "module",
   "main": "server.js",
