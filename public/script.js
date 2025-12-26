@@ -17,7 +17,7 @@ fetch('/api/grid')
 
 function processData(gridInfo) {
     const drivers = gridInfo.rows
-    // drivers.sort((a,b) => a.pos - b.pos)
+    drivers.sort((a,b) => a.pos - b.pos)
     const n_drivers = gridInfo.rowCount
     const n_columns = Math.ceil(n_drivers/10)
     for (let i = 0; i < n_columns; i++) {
@@ -40,11 +40,9 @@ function processData(gridInfo) {
         `;
         const gridDef = `grid-col-${d.pos % 10 == 0 ? Math.floor(d.pos / 10) - 1 : Math.floor(d.pos / 10)}`
         document.getElementById(gridDef).innerHTML += card;
-        //console.log(`Driver ${d.firstname} ${d.lastname} with team ${d.team} is #${d.color.toString(16)}`)
         document.getElementById(`driver-${d.pos}`).style.borderLeftColor = `#${d.color.toString(16).toUpperCase().padStart(6, '0')}`
     });
 
-    // 2. GSAP Animation Timeline
     const tl = gsap.timeline({ paused:true, delay: 0.5 });
 
     tl.to("#header", { opacity: 1, x: 20, duration: 0.6 })
