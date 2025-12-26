@@ -60,7 +60,7 @@ function processData(gridInfo) {
     const obs = new OBSWebSocket();
 
     obs.on('CurrentProgramSceneChanged', (data) => {
-        if (data.sceneName == 'F1') tl.restart()
+        if (data.sceneName == OBS_SCENE) tl.restart()
         else {tl.restart(); tl.pause()}
     })
 
